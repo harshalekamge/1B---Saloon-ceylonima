@@ -1,0 +1,7 @@
+{
+  "name": "Ceylonima Luxury Saloon",
+  "description": "A high-end salon website featuring AI-powered styling consultations, booking systems, and a premium service showcase.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
