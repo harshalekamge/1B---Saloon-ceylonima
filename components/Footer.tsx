@@ -35,9 +35,8 @@ const Footer: React.FC = () => {
           <div>
             <h4 className="text-lg font-serif mb-6">Location</h4>
             <ul className="space-y-4 text-stone-400 text-sm font-light">
-              <li>123 Luxury Lane, Ward Place,<br />Colombo 07, Sri Lanka</li>
-              <li>hello@ceylonima.com</li>
-              <li>+94 11 234 5678</li>
+              <li>146A Professor Nandadasa Kodagoda Road,<br />Colombo 00700, Sri Lanka</li>
+              <li><a href="tel:+94788763948" className="hover:text-white transition-colors">+94 78 876 3948</a></li>
             </ul>
           </div>
 

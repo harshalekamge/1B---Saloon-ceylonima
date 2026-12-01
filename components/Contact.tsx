@@ -37,8 +37,8 @@ const Contact: React.FC = () => {
                 <div>
                   <h4 className="text-sm font-bold tracking-widest uppercase text-stone-900 mb-2">Our Sanctuary</h4>
                   <p className="text-stone-500 text-sm font-light leading-relaxed">
-                    123 Luxury Lane, Ward Place,<br />
-                    Colombo 07, Sri Lanka
+                    146A Professor Nandadasa Kodagoda Road,<br />
+                    Colombo 00700, Sri Lanka
                   </p>
                 </div>
               </div>
@@ -52,8 +52,7 @@ const Contact: React.FC = () => {
                 <div>
                   <h4 className="text-sm font-bold tracking-widest uppercase text-stone-900 mb-2">Concierge</h4>
                   <p className="text-stone-500 text-sm font-light leading-relaxed">
-                    +94 11 234 5678<br />
-                    hello@ceylonima.com
+                    <a href="tel:+94788763948" className="hover:text-gold transition-colors">+94 78 876 3948</a>
                   </p>
                 </div>
               </div>
