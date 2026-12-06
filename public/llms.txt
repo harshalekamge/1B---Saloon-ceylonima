@@ -8,10 +8,10 @@
 
 ## Pages
 
-- [Home](https://saloon-ceylonima.vercel.app/): the full single-page site
-- [Services and prices](https://saloon-ceylonima.vercel.app/#services): hair, skin, makeup and packages, from LKR 4,500
-- [Our story](https://saloon-ceylonima.vercel.app/#about): the salon's background and values
-- [Contact](https://saloon-ceylonima.vercel.app/#contact): address, phone, opening hours and enquiry form
+- [Home](https://ceylonima.harshalekamge.com/): the full single-page site
+- [Services and prices](https://ceylonima.harshalekamge.com/#services): hair, skin, makeup and packages, from LKR 4,500
+- [Our story](https://ceylonima.harshalekamge.com/#about): the salon's background and values
+- [Contact](https://ceylonima.harshalekamge.com/#contact): address, phone, opening hours and enquiry form
 
 ## Services
 
