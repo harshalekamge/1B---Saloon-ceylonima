@@ -1,0 +1,29 @@
+# Saloon Ceylonima
+
+> Luxury hair salon and spa in Colombo 07, Sri Lanka. Haircuts and styling, colouring, keratin, facials, and bridal and party makeup. Prices are in Sri Lankan rupees (LKR).
+
+- Address: 146A Professor Nandadasa Kodagoda Road, Colombo 00700, Sri Lanka
+- Phone and bookings: +94 78 876 3948
+- Hours: Monday to Friday 09:00–20:00, Saturday 10:00–18:00, Sunday by appointment
+
+## Pages
+
+- [Home](https://saloon-ceylonima.vercel.app/): the full single-page site
+- [Services and prices](https://saloon-ceylonima.vercel.app/#services): hair, skin, makeup and packages, from LKR 4,500
+- [Our story](https://saloon-ceylonima.vercel.app/#about): the salon's background and values
+- [Contact](https://saloon-ceylonima.vercel.app/#contact): address, phone, opening hours and enquiry form
+
+## Services
+
+- Haircut & Styling: from LKR 4,500
+- Artisanal Hair Coloring: from LKR 12,000
+- Keratin / Smoothening: from LKR 25,000
+- Luxury Hair Treatments: from LKR 6,500
+- Deep Cleansing Facial: LKR 7,500
+- Glow & Anti-Aging Facial: LKR 12,500
+- Acne Defense Treatment: LKR 9,500
+- Sophisticated Party Makeup: LKR 12,000
+- Bridal Artistry: from LKR 45,000
+- Photoshoot Makeup: LKR 15,000
+- Bridal Grooming Suite: from LKR 95,000
+- Special Occasion Ritual: from LKR 35,000
